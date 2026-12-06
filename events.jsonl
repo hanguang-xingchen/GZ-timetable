@@ -31,3 +31,5 @@
 {"date": "2026-12-02", "type": "weekday"}
 {"date": "2026-12-03", "type": "special","note":"顺德区二模"}
 {"date": "2026-12-04", "type": "special","note":"顺德区二模，下午16:40许放学"}
+{"date": "2026-12-05", "type": "vacation"}
+{"date": "2026-12-06", "type": "vacation"}
